@@ -1,5 +1,11 @@
 # Pip & Momo — Spot the Difference
 
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/JianChao-Ma/pip-momo-spot-the-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/JianChao-Ma/pip-momo-spot-the-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+
+Built for the [make.fun](https://make.fun) bounty "Make the best spot the difference game".
+
 A cozy spot-the-difference game for the desktop browser. Pip the puppy and Momo the cat
 star in three hand-drawn scenes — a sunny picnic, a rainy café and a starlight camp.
 Each scene hides 6–8 sneaky changes between the original picture and its twin: a sun
