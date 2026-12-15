@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip &amp; Momo — Spot the Difference</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23fff3e0'/%3E%3Cellipse cx='24' cy='30' rx='11' ry='9' fill='%23f4a259'/%3E%3Ccircle cx='15' cy='17' r='5' fill='%23f4a259'/%3E%3Ccircle cx='33' cy='17' r='5' fill='%23f4a259'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <svg id="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="#fff3e0"/>
+        <circle cx="15" cy="17" r="5" fill="#f4a259"/>
+        <circle cx="33" cy="17" r="5" fill="#f4a259"/>
+        <ellipse cx="24" cy="30" rx="11" ry="9" fill="#f4a259"/>
+        <circle cx="20" cy="28" r="1.8" fill="#5b3a29"/>
+        <circle cx="28" cy="28" r="1.8" fill="#5b3a29"/>
+        <path d="M21 33q3 3 6 0" stroke="#5b3a29" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1>Pip &amp; Momo</h1>
+        <p>Spot the Difference</p>
+      </div>
+    </div>
+    <nav id="level-tabs" aria-label="Levels"></nav>
+    <button id="mute-btn" class="icon-btn" title="Sound on/off (M)" aria-label="Toggle sound">🔊</button>
+  </header>
+
+  <section id="hud" aria-label="Game status">
+    <div id="found-box">
+      <span id="found-count">0 / 6</span>
+      <span id="found-label">found · <b id="left-count">6 left</b></span>
+      <div id="pips" aria-hidden="true"></div>
+    </div>
+    <div id="timer-box">
+      <div id="timer-track"><div id="timer-fill"></div></div>
+      <span id="timer-text">2:30</span>
+    </div>
+    <div id="score-box">
+      <span id="score-label">Score</span>
+      <span id="score-count">0</span>
+      <span id="combo-badge" hidden>Combo ×2</span>
+    </div>
+    <div id="hud-buttons">
+      <button id="hint-btn" class="pill-btn" title="Hint (H)">💡 Hint <span id="hint-count">3</span></button>
+      <button id="pause-btn" class="pill-btn" title="Pause (P)">⏸ Pause</button>
+      <button id="restart-btn" class="pill-btn" title="Restart level (R)">↻ Restart</button>
+    </div>
+  </section>
+
+  <main id="stage">
+    <figure class="panel-card" id="panel-left-card">
+      <figcaption><span class="panel-tag tag-original">Original</span><span class="panel-name" id="scene-name-left"></span></figcaption>
+      <div class="panel" id="panel-left" role="button" aria-label="Original picture, click a difference"></div>
+    </figure>
+    <div id="versus" aria-hidden="true">VS</div>
+    <figure class="panel-card" id="panel-right-card">
+      <figcaption><span class="panel-tag tag-changed">Changed</span><span class="panel-name" id="scene-name-right"></span></figcaption>
+      <div class="panel" id="panel-right" role="button" aria-label="Changed picture, click a difference"></div>
+    </figure>
+  </main>
+
+  <footer id="helpbar">
+    <span>🖱 Click a difference in <b>either</b> picture</span>
+    <span class="dot">·</span><span>Wrong click <b>−3 seconds</b></span>
+    <span class="dot">·</span><span>Finds in a row build your <b>combo</b></span>
+    <span class="dot">·</span><span><kbd>H</kbd> hint <kbd>P</kbd> pause <kbd>R</kbd> restart</span>
+  </footer>
+</div>
+
+<div id="toast" hidden></div>
+<div id="modal-backdrop" hidden>
+  <div id="modal" role="dialog" aria-modal="true"></div>
+</div>
+<div id="confetti" aria-hidden="true"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
